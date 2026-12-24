@@ -236,7 +236,7 @@
     else hint(dev.assignable(source.dataset.code)?'Перетащи сюда действие с верхней панели.':'Эта клавиша зарезервирована.');
   });
   root.addEventListener('pointercancel',stopDrag);
-  window.addEventListener('blur',()=>{stopDrag();root.querySelectorAll('.lit').forEach(el=>el.classList.remove('lit'));});
+  window.addEventListener('blur',()=>{emit('SpaceUp');stopDrag();root.querySelectorAll('.lit').forEach(el=>el.classList.remove('lit'));});
   function light(code,on){
     if(!draft)return;
     for(const node of root.querySelectorAll('[data-code]')){
@@ -274,7 +274,10 @@
     if(system.includes(code))emit(code);
     else if(root.hidden)emit(keys().indexOf(code)+(state.scheme?10:0));
   },true);
-  window.addEventListener('keyup',e=>light(e.code,false),true);
+  window.addEventListener('keyup',e=>{
+    if(e.code==='Space')emit('SpaceUp');
+    light(e.code,false);
+  },true);
   window.addEventListener('mousedown',e=>{
     if(!runtime || !state || e.button>4)return;
     const code='Mouse'+e.button;
