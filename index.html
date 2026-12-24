@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name=robots content=noindex,nofollow><title>HANDWORK · 0.9</title>
+<link rel="author" href="Credits.txt">
+<style>
+html,body{margin:0;background:#111a22;color:#fff4da;overflow:hidden;font:bold 20px system-ui}
+canvas{display:block;width:100vw;height:100vh;outline:none}
+div{position:fixed;inset:47% 0 auto;text-align:center;pointer-events:none}
+progress{display:block;margin:20px auto;accent-color:#ff6442}
+</style>
+<canvas tabindex="0" id="game"></canvas>
+<div>HANDWORK<progress max="1" value="0"></progress></div>
+<script src="Build/WebGL.loader.js"></script>
+<script>
+const game=document.getElementById("game"), label=document.querySelector("div");
+game.oncontextmenu=e=>e.preventDefault();
+document.addEventListener("keydown",e=>{if(["Tab","Backspace","Space","Escape"].includes(e.code))e.preventDefault()});
+createUnityInstance(game,{
+ dataUrl:"Build/WebGL.data",
+ frameworkUrl:"Build/WebGL.framework.js",
+ codeUrl:"Build/WebGL.wasm",
+ streamingAssetsUrl:"StreamingAssets",companyName:"Handwork",productName:"HANDWORK",productVersion:"0.9",
+ devicePixelRatio:Math.min(devicePixelRatio,1.5)
+},p=>document.querySelector("progress").value=p).then(()=>{label.remove();game.focus()}).catch(e=>{label.textContent="Не удалось запустить игру. "+e});
+</script></html>

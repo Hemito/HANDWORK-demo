@@ -1,0 +1,42 @@
+HANDWORK 0.9 · Авторы движений
+
+Open Motion Project — ACCAD / The Ohio State University
+https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+
+Male2_E1_JabLeft, Male2_E2_JabRight
+Male2_E16_BodyJabLeft, Male2_E15_BodyJabRight
+Male2_E3_CrossLeft, Male2_E4_CrossRight
+Male2_E13_BodyCrossLeft, Male2_E14_BodyCrossRight
+Male2_E5_HookLeft, Male2_E6_HookRight
+Male2_E9_BodyHookLeft, Male2_E10_BodyHookRight
+Male2_E11_BlockLeftHigh, Male2_E13_BlockRightHigh
+Male2_E12_BlockLeftLow, Male2_E14_BlockRightLow
+
+Male2_E11_BackfistLeft, Male2_E12_BackfistRight
+Male2_E7_UppercutLeft, Male2_E8_UppercutRight
+Male2_E15_BlockLeftMiddle, Male2_E17_BlockMiddleHigh, Male2_E18_BlockMiddleLow
+
+Для HANDWORK исходные BVH преобразованы в FBX с адаптацией скелета и начальной позиции. Движения перенесены на HumanM через Unity Humanoid. Из записей выбраны отдельные фазы, изменены темп, траектории и точки контакта.
+
+На стенде исходные клипы воспроизводятся целиком на HumanM. В бою используются также следующие источники.
+
+Motifect AI — Combat и Martial Arts
+https://motifect.itch.io/motifect-combat-motion-pack
+https://motifect.itch.io/motifect-martial-arts-motion-pack
+
+Cosindra MotionSmith — Combat
+https://cosindra.itch.io/free-combat-animations-ue5-manny
+
+Kay Lousberg — KayKit Character Animations (CC0)
+https://kaylousberg.itch.io/kaykit-character-animations
+
+Quaternius — Universal Animation Library (CC0)
+https://quaternius.com/packs/universalanimationlibrary.html
+https://quaternius.com/packs/universalanimationlibrary2.html
+Quaternius / KinemIQ — Free Game Animations (CC0)
+https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0
+
+Манекен HumanM — Kevin Iglesias, Human Animations.
+Шрифт Inter — Rasmus Andersson и соавторы, SIL Open Font License 1.1.
