@@ -7,3 +7,8 @@ https://kinemiq.app/animations/death-fall-backwards/
 https://motifect.itch.io/motifect-combat-motion-pack
 
 Оба фрагмента адаптированы под HumanM. В игре изменены длительность и переход от удара.
+
+
+Парный нокаут — Rokoko · Sam Lazarus, Fight, KnockOut_Winner и KnockOut_Loser.
+https://www.rokoko.com/resources/rokoko-mocap-13-free-fight-animations
+Фрагменты адаптированы под HumanM, синхронизированы и сокращены для добивания.
