@@ -1,0 +1,9 @@
+HANDWORK · Анимации падений
+
+Падение на спину — Quaternius · KinemIQ, Death_fall_backwards, CC0 1.0.
+https://kinemiq.app/animations/death-fall-backwards/
+
+Падение на колени — Motifect AI, Combat Motion Pack, knocked_to_knees.
+https://motifect.itch.io/motifect-combat-motion-pack
+
+Оба фрагмента адаптированы под HumanM. В игре изменены длительность и переход от удара.
