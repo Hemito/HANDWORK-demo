@@ -2,10 +2,10 @@
 <html lang="ru">
 <meta charset="utf-8">
 <link rel="author" href="Credits.txt">
-<title>HANDWORK · 0.6.12</title>
+<title>HANDWORK · 0.6.13</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="controls.css?v=0.6.12">
+<link rel="stylesheet" href="controls.css?v=0.6.13">
 <style>
 html,body{margin:0;background:#111a22;color:#fff4da;overflow:hidden;font:bold 20px system-ui}
 canvas{display:block;width:100vw;height:100vh;outline:none}
@@ -15,18 +15,18 @@ progress{display:block;margin:20px auto;accent-color:#ff6442}
 <canvas tabindex="0" id="game"></canvas>
 <div id="loading">HANDWORK<progress max="1" value="0"></progress></div>
 <section id="controls" hidden></section>
-<script src="devices.js?v=0.6.12"></script>
-<script src="controls.js?v=0.6.12"></script>
-<script src="Build/WebGL.loader.js?v=0.6.12"></script>
+<script src="devices.js?v=0.6.13"></script>
+<script src="controls.js?v=0.6.13"></script>
+<script src="Build/WebGL.loader.js?v=0.6.13"></script>
 <script>
 const game=document.getElementById("game"), label=document.getElementById("loading");
 game.oncontextmenu=e=>e.preventDefault();
 document.addEventListener("keydown",e=>{if(["Tab","Backspace","Space","Escape"].includes(e.code))e.preventDefault()});
 createUnityInstance(game,{
- dataUrl:"Build/WebGL.data?v=0.6.12",
- frameworkUrl:"Build/WebGL.framework.js?v=0.6.12",
- codeUrl:"Build/WebGL.wasm?v=0.6.12",
- streamingAssetsUrl:"StreamingAssets",companyName:"Handwork",productName:"HANDWORK",productVersion:"0.6.12",
+ dataUrl:"Build/WebGL.data?v=0.6.13",
+ frameworkUrl:"Build/WebGL.framework.js?v=0.6.13",
+ codeUrl:"Build/WebGL.wasm?v=0.6.13",
+ streamingAssetsUrl:"StreamingAssets",companyName:"Handwork",productName:"HANDWORK",productVersion:"0.6.13",
  devicePixelRatio:Math.min(devicePixelRatio,1.5)
 },p=>document.querySelector("progress").value=p).then(instance=>{label.remove();game.focus();window.Handwork.ready(instance)}).catch(e=>{label.textContent="Не удалось запустить игру. "+e});
 </script></html>
